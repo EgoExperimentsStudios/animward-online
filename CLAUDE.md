@@ -17,3 +17,9 @@ Personal site for Anim Ward. Two repos must stay identical: `animward-com` (anim
 ## Workflow
 - Plain static HTML, no build step (`.nojekyll`).
 - Make changes on a branch and open a PR. Send desktop and phone screenshots, then merge only when the owner says so.
+
+## Design
+- Palette comes from the stage photo: curtain indigo `#13112b` background, stage violet `#8b72ff` for links and focus, lavender-white `#ece9f7` text, dusk `#a49fc0` secondary text.
+- One typeface: Montserrat variable, self-hosted in `fonts/` (OFL). The name is set in weight 700, normal case, at a modest size (the owner finds a huge name "too ego"). The role line is in 600 and body text in 400. (The owner asked for Alliance No. 2 or Proxima Nova; both are paid fonts, so Montserrat is the free stand-in. Swap it in if licensed files arrive.)
+- The photo is the hero. Keep the name modest: no giant or all-caps name treatment. No ALL-CAPS labels, no decorative rules, no two-tone headlines.
+- Motion: one page-load moment only (the stage lights coming up on the photo, then the name rising), switched off for reduced motion.
