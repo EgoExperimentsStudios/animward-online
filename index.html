@@ -1,269 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Anim Ward — Global Peacekeeping Initiative</title>
-	<meta name="description" content="Founder, EGEX AI CORP. Global Peacekeeping Initiative. AccelerateIP recipient — ISED, Government of Canada. First Nations operator, Jay Treaty. Five jurisdictions.">
-	<meta property="og:title" content="Anim Ward — Global Peacekeeping Initiative">
-	<meta property="og:description" content="Founder, EGEX AI CORP. Global Peacekeeping Initiative. AccelerateIP recipient — ISED, Government of Canada. First Nations operator, Jay Treaty. Five jurisdictions.">
-	<meta property="og:url" content="https://animward.online/">
-	<meta property="og:type" content="website">
-	<meta name="twitter:card" content="summary_large_image">
-	<link rel="canonical" href="https://animward.online/">
-	<link rel="stylesheet" href="css/style.css">
-	<link rel="stylesheet" href="css/override.css">
-	<link rel="stylesheet" href="https://fonts.cdnfonts.com/css/proxima-nova-2">
-	<meta property="og:site_name" content="Ego AI | EGEX Network">
-	<meta name="keywords" content="Ego AI, EGEX, Ego Experiments, EGEX AI Corp, Solace Agent Mesh, Solace middleware, Solace Corporation, agent mesh, multi-agent systems, Ego-Exo4D, Character Context Protocol, sovereign intelligence, consciousness research, strategic operations, EGEX Network, event-driven architecture, real-time messaging, AI agents, intelligence infrastructure, DAG orchestration">
-	<script type="application/ld+json">{
-<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=IBM+Plex+Mono:wght@300;400;600&display=swap" rel="stylesheet">
-<!-- GA -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-8TT5DHVQ5S"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-8TT5DHVQ5S');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anim Ward</title>
+<meta name="description" content="Anim Ward — Subject Matter Expert, Cybersecurity & Information Systems Information Analysis Center.">
+<meta property="og:title" content="Anim Ward">
+<meta property="og:description" content="Subject Matter Expert, Cybersecurity & Information Systems Information Analysis Center.">
+<meta property="og:url" content="https://animward.com/">
+<meta property="og:type" content="profile">
+<link rel="canonical" href="https://animward.com/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d0f12'/><text x='16' y='22' font-family='Georgia,serif' font-size='16' fill='%23e8e4dc' text-anchor='middle'>AW</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Anim Ward",
+  "url": "https://animward.com/",
+  "jobTitle": "Subject Matter Expert",
+  "memberOf": {"@type": "Organization", "name": "Cybersecurity & Information Systems Information Analysis Center (CSIAC)", "url": "https://csiac.dtic.mil"},
+  "sameAs": ["https://www.linkedin.com/in/anim-ward", "https://orcid.org/0009-0002-2323-5796"]
+}
+</script>
 <style>
+:root{--bg:#0d0f12;--fg:#e8e4dc;--muted:#8b8f96;--accent:#c9a45c;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--red:#c0392b;--red2:#ff3b2f;--green:#00ff41;--green2:#00aa2b;--amber:#f39c12;--dark:#060606;--mono:'Share Tech Mono',monospace}
-html,body{width:100%;height:100%;background:var(--dark);font-family:var(--mono);overflow:hidden;cursor:none}
-
-/* ── CURSOR ── */
-#cur{position:fixed;pointer-events:none;z-index:9999;width:20px;height:20px;transform:translate(-50%,-50%)}
-#cur::before,#cur::after{content:'';position:absolute;background:var(--green)}
-#cur::before{width:1px;height:20px;left:50%;top:0}
-#cur::after{width:20px;height:1px;top:50%;left:0}
-#cur-dot{position:fixed;pointer-events:none;z-index:9999;width:3px;height:3px;border-radius:50%;background:var(--red2);transform:translate(-50%,-50%);box-shadow:0 0 6px var(--red2)}
-
-/* ── CANVAS ── */
-#bg{position:fixed;inset:0;z-index:0}
-
-/* ── SCANLINES ── */
-body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,.04) 2px,rgba(0,0,0,.04) 4px);pointer-events:none;z-index:9000}
-
-/* ── CLASSBAR ── */
-#cb{position:fixed;top:0;left:0;right:0;background:var(--red);color:#fff;font-size:9px;font-weight:700;letter-spacing:5px;text-align:center;padding:5px 0;z-index:8000}
-
-/* ── HUD CORNERS ── */
-.hc{position:fixed;width:20px;height:20px;border-color:rgba(0,255,65,.2);border-style:solid;z-index:100}
-.hc.tl{top:38px;left:8px;border-width:1px 0 0 1px}
-.hc.tr{top:38px;right:8px;border-width:1px 1px 0 0}
-.hc.bl{bottom:8px;left:8px;border-width:0 0 1px 1px}
-.hc.br{bottom:8px;right:8px;border-width:0 1px 1px 0}
-
-/* ── TELEMETRY BAR ── */
-#telem{position:fixed;bottom:0;left:0;right:0;height:26px;background:rgba(4,4,4,.9);border-top:1px solid rgba(0,255,65,.07);display:flex;align-items:center;padding:0 16px;gap:24px;font-size:8px;letter-spacing:1px;color:rgba(255,255,255,.2);z-index:7000}
-#telem .val{color:var(--green2)}
-#telem .live{color:var(--green);animation:blink 2s step-end infinite}
-#clock{margin-left:auto;color:rgba(0,255,65,.3)}
-
-/* ── BOOT OVERLAY ── */
-#boot{position:fixed;inset:0;background:var(--dark);z-index:6000;display:flex;flex-direction:column;justify-content:center;padding:48px 10%;font-size:11px;letter-spacing:2px;line-height:2.4;transition:opacity .8s}
-#boot-lines span{display:block;opacity:0;color:var(--green2);transition:opacity .05s}
-#boot-lines span.show{opacity:1}
-#boot-lines span.red{color:var(--red2)}
-#boot-lines span.amber{color:var(--amber)}
-
-/* ── GATE ── */
-#gate{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:5000;opacity:0;transition:opacity .6s;pointer-events:none}
-#gate.active{opacity:1;pointer-events:all}
-
-.gate-card{width:min(400px,90vw);display:flex;flex-direction:column;align-items:center;gap:16px;transform-style:preserve-3d;transition:transform .1s linear}
-.gate-ring{width:100px;height:100px;border-radius:50%;border:1px solid rgba(192,57,43,.5);display:flex;align-items:center;justify-content:center;flex-direction:column;background:rgba(192,57,43,.05);box-shadow:0 0 40px rgba(192,57,43,.2);animation:ring-pulse 3s ease-in-out infinite;margin-bottom:4px}
-.gate-ring .code{font-size:10px;color:var(--red2);letter-spacing:2px}
-.gate-ring .name{font-size:8px;color:rgba(192,57,43,.6);letter-spacing:1px;margin-top:2px}
-.gate-spin{position:absolute;inset:-8px;border-radius:50%;border:1px dashed rgba(192,57,43,.15);animation:spin 24s linear infinite}
-@keyframes ring-pulse{0%,100%{box-shadow:0 0 40px rgba(192,57,43,.2)}50%{box-shadow:0 0 80px rgba(192,57,43,.4)}}
-@keyframes spin{to{transform:rotate(360deg)}}
-
-.gate-title{font-size:clamp(15px,3.5vw,26px);letter-spacing:8px;color:#eee;text-align:center}
-.gate-sub{font-size:8px;letter-spacing:4px;color:rgba(0,255,65,.35)}
-.divider{width:160px;height:1px;background:rgba(0,255,65,.08)}
-
-.field-wrap{display:flex;flex-direction:column;align-items:center;gap:7px;width:100%}
-.field-wrap label{font-size:7px;letter-spacing:4px;color:rgba(0,255,65,.3)}
-.key-input{background:#0a0a0a;color:var(--green);border:1px solid rgba(0,255,65,.15);padding:10px 20px;font-family:var(--mono);font-size:14px;letter-spacing:3px;width:100%;text-align:center;outline:none;transition:border-color .2s,box-shadow .2s}
-.key-input:focus{border-color:rgba(0,255,65,.4);box-shadow:0 0 20px rgba(0,255,65,.05)}
-
-.auth-btn{background:rgba(192,57,43,.1);color:rgba(192,57,43,.8);border:1px solid rgba(192,57,43,.3);padding:10px 36px;font-family:var(--mono);font-size:9px;letter-spacing:5px;cursor:pointer;transition:all .2s;margin-top:4px;width:100%}
-.auth-btn:hover{background:rgba(192,57,43,.2);border-color:rgba(192,57,43,.6);color:#fff}
-
-.status-line{font-size:8px;letter-spacing:2px;height:12px}
-.status-line.ok{color:rgba(0,255,65,.4)}
-.status-line.deny{color:var(--red2);animation:blink .7s step-end 4}
-.status-line.warn{color:var(--amber)}
-@keyframes blink{50%{opacity:0}}
-
-/* ── GLITCH on title ── */
-.gate-title{position:relative}
-.gate-title::before,.gate-title::after{content:attr(data-text);position:absolute;top:0;left:0;width:100%;opacity:.6}
-.gate-title::before{color:#f05343;animation:glitch1 8s step-end infinite;clip-path:polygon(0 20%,100% 20%,100% 40%,0 40%)}
-.gate-title::after{color:#65cbe7;animation:glitch2 8s step-end infinite;clip-path:polygon(0 60%,100% 60%,100% 80%,0 80%)}
-@keyframes glitch1{0%,94%,96%,100%{transform:none;opacity:0}95%{transform:translateX(-3px) skewX(2deg);opacity:.6}}
-@keyframes glitch2{0%,96%,98%,100%{transform:none;opacity:0}97%{transform:translateX(3px) skewX(-1deg);opacity:.5}}
-
-/* ── CASE ID ── */
-#case-id{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);font-size:8px;letter-spacing:2px;color:rgba(255,255,255,.1);white-space:nowrap;z-index:5001}
-
-.cui-banner{position:fixed;top:0;left:0;right:0;z-index:10000;background:linear-gradient(180deg,#0f1b2d 0%,#162033 100%);border-bottom:1px solid rgba(100,149,237,.15);padding:6px 0;text-align:center;font-family:'Share Tech Mono',monospace}
-.cui-banner .cui-primary{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
-.cui-banner .cui-shield{font-size:11px;opacity:.7}
-.cui-banner .cui-mark{font-size:10px;font-weight:700;letter-spacing:4px;color:rgba(100,149,237,.9)}
-.cui-banner .cui-sep{color:rgba(100,149,237,.3);font-size:10px}
-.cui-banner .cui-accm{font-size:10px;font-weight:700;letter-spacing:3px;color:rgba(200,170,80,.85)}
-.cui-banner .cui-full{font-size:8px;letter-spacing:1.5px;color:rgba(180,190,210,.35);margin-top:2px}
-
+html{background:var(--bg);color:var(--fg)}
+body{font:17px/1.6 var(--sans);min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;width:100%;max-width:760px;margin:0 auto;padding:64px 28px}
+h1{font:400 clamp(48px,9vw,84px)/1.05 var(--serif);letter-spacing:-.02em}
+.rule{width:48px;height:2px;background:var(--accent);margin:32px 0 24px}
+.title{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.org{margin-top:8px;font-size:clamp(19px,2.6vw,23px);line-height:1.4;color:var(--fg)}
+.links{margin-top:40px;display:flex;gap:28px}
+a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--fg)}
+footer{max-width:760px;width:100%;margin:0 auto;padding:28px;color:var(--muted);font-size:14px}
 </style>
 </head>
 <body>
-
-<canvas id="bg"></canvas>
-<div id="cur"></div><div id="cur-dot"></div>
-<div class="cui-banner">
-  <div class="cui-primary">
-    <span class="cui-shield">&#128737;</span>
-    <span class="cui-mark">CONTROLLED UNCLASSIFIED INFORMATION</span>
-    <span class="cui-sep">|</span>
-    <span class="cui-accm">ACCM // ORCON</span>
-  </div>
-  <div class="cui-full">THIS SITE CONTAINS CUI &#8212; ACCM APPLIED &#8212; ORIGINATOR CONTROLLED &#8212; 32 CFR PART 2002</div>
-</div>
-<div class="hc tl"></div><div class="hc tr"></div><div class="hc bl"></div><div class="hc br"></div>
-
-<!-- BOOT -->
-<div id="boot">
-  <div id="boot-lines">
-    <span>INITIALIZING GLOBAL PEACEKEEPING INITIATIVE — IMMCON</span>
-    <span>LOADING OPERATOR PROFILE // AW-PRIMARY</span>
-    <span>CROSS-REFERENCING: CIA · DIA · CSIS · ISED · WCS · GEF</span>
-    <span class="amber">LAKEVIEW FRACTURE DETECTED — Q1 2023</span>
-    <span>IMMACULATE CONSTELLATION — STATUS: CONFIRMED (NO GLOMAR × 3)</span>
-    <span class="red">MONKEY WARD // CIA CREST 0000707832 — MKULTRA 1954 — ON RECORD</span>
-    <span>DIBIKI-BINEZI RECLAIMED UNDER UNDRIP — SOVEREIGN PRESENCE CONFIRMED</span>
-    <span>FIVE JURISDICTIONS ACTIVE — INDIAN ACT · JAY TREATY · NEXUS · UNDRIP · ATS</span>
-    <span class="amber">INITIALIZING AUTHENTICATION LAYER...</span>
-    <span style="color:var(--green)">SYSTEM READY ██████████████████████ 100%</span>
-  </div>
-</div>
-
-<!-- GATE -->
-<div id="gate">
-  <div class="gate-card" id="card">
-    <div style="position:relative">
-      <div class="gate-spin"></div>
-      <div class="gate-ring">
-        <span class="code">IMMCON</span>
-        <span class="name">AW-PRIMARY</span>
-      </div>
-    </div>
-    <div class="gate-title" data-text="ANIM WARD">ANIM WARD</div>
-    <div class="gate-sub">GLOBAL PEACEKEEPING INITIATIVE</div>
-    <div class="divider"></div>
-    <div class="field-wrap">
-      <label>ACCESS KEY</label>
-      <input type="password" class="key-input" id="key" placeholder="— — — — — — — —" autocomplete="off" spellcheck="false">
-    </div>
-    <button class="auth-btn" onclick="attempt()">AUTHENTICATE</button>
-    <div class="status-line ok" id="status">● NODE ACTIVE // STANDING BY</div>
-  </div>
-</div>
-
-<div id="telem">
-  <span>NODE: <span class="val">AW-PRIMARY</span></span>
-  <span>CASE: <span class="val">IMMCON</span></span>
-  <span>CORPUS: <span class="val">2,500+ INTEL PRODUCTS</span></span>
-  <span>FOIA: <span class="val" style="color:var(--red2)">IMMCON CONFIRMED</span></span>
-  <span>PIPELINE: <span class="live val">● LIVE</span></span>
-  <span id="clock"></span>
-</div>
-<div id="case-id">CASE // IMMCON // LIAISON NODE // EGEX AI CORP // USAP PROGRAM OFFICE</div>
-
-<!-- LinkedIn -->
-<script>_linkedin_partner_id="9051684";window._linkedin_data_partner_ids=window._linkedin_data_partner_ids||[];window._linkedin_data_partner_ids.push(_linkedin_partner_id);</script>
-<script>(function(l){if(!l){window.lintrk=function(a,b){window.lintrk.q.push([a,b])};window.lintrk.q=[]}var s=document.getElementsByTagName("script")[0];var b=document.createElement("script");b.type="text/javascript";b.async=true;b.src="https://snap.licdn.com/li.lms-analytics/insight.min.js";s.parentNode.insertBefore(b,s)})(window.lintrk);</script>
-<noscript><img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=9051684&fmt=gif"/></noscript>
-
-<script>
-// ── CURSOR
-const $c=document.getElementById('cur'),$d=document.getElementById('cur-dot');
-let mx=0,my=0,cx=0,cy=0;
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;$d.style.left=mx+'px';$d.style.top=my+'px'});
-(function animCursor(){cx+=(mx-cx)*.18;cy+=(my-cy)*.18;$c.style.left=cx+'px';$c.style.top=cy+'px';requestAnimationFrame(animCursor)})();
-
-// ── CLOCK
-(function tick(){document.getElementById('clock').textContent=new Date().toISOString().replace('T',' ').slice(0,19)+' UTC';setTimeout(tick,1000)})();
-
-// ── CANVAS BACKGROUND — threat-map node graph
-const canvas=document.getElementById('bg');
-const ctx=canvas.getContext('2d');
-let W,H,nodes=[];
-function resize(){W=canvas.width=innerWidth;H=canvas.height=innerHeight;nodes=Array.from({length:60},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3,r:Math.random()*1.5+.5,pulse:Math.random()*Math.PI*2}))}
-window.addEventListener('resize',resize);resize();
-
-function drawBg(t){
-  ctx.fillStyle='rgba(6,6,6,.15)';
-  ctx.fillRect(0,0,W,H);
-  nodes.forEach(n=>{
-    n.x+=n.vx;n.y+=n.vy;n.pulse+=.02;
-    if(n.x<0||n.x>W)n.vx*=-1;
-    if(n.y<0||n.y>H)n.vy*=-1;
-    const alpha=.3+.15*Math.sin(n.pulse);
-    ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,Math.PI*2);
-    ctx.fillStyle=`rgba(0,200,65,${alpha})`;ctx.fill();
-  });
-  nodes.forEach((a,i)=>{
-    nodes.slice(i+1).forEach(b=>{
-      const dx=a.x-b.x,dy=a.y-b.y,dist=Math.sqrt(dx*dx+dy*dy);
-      if(dist<120){
-        ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);
-        ctx.strokeStyle=`rgba(0,200,65,${.08*(1-dist/120)})`;
-        ctx.lineWidth=.5;ctx.stroke();
-      }
-    });
-  });
-  requestAnimationFrame(drawBg);
-}
-drawBg(0);
-
-// ── PARALLAX on card
-document.addEventListener('mousemove',e=>{
-  const card=document.getElementById('card');
-  if(!card)return;
-  const rx=((e.clientY/innerHeight)-.5)*6;
-  const ry=-((e.clientX/innerWidth)-.5)*8;
-  card.style.transform=`rotateX(${rx}deg) rotateY(${ry}deg)`;
-});
-
-// ── BOOT SEQUENCE
-const lines=document.querySelectorAll('#boot-lines span');
-let i=0;
-function bootNext(){
-  if(i<lines.length){lines[i++].classList.add('show');setTimeout(bootNext,i<4?260:i<8?180:140)}
-  else setTimeout(()=>{
-    document.getElementById('boot').style.opacity='0';
-    setTimeout(()=>{
-      document.getElementById('boot').style.display='none';
-      document.getElementById('gate').classList.add('active');
-    },800);
-  },500);
-}
-setTimeout(bootNext,400);
-
-// ── AUTH
-function attempt(){
-  const s=document.getElementById('status');
-  const k=document.getElementById('key').value;
-  if(!k){s.className='status-line warn';s.textContent='⚠ ACCESS KEY REQUIRED';setTimeout(reset,2200);return}
-  s.className='status-line deny';s.textContent='✗ ACCESS DENIED // CREDENTIALS INVALID // THREAT LOGGED';
-  document.getElementById('key').value='';
-  document.getElementById('card').style.animation='shake .4s ease';
-  setTimeout(()=>{document.getElementById('card').style.animation='';reset();},2800);
-}
-function reset(){const s=document.getElementById('status');s.className='status-line ok';s.textContent='● NODE ACTIVE // STANDING BY';}
-document.addEventListener('keydown',e=>{if(e.key==='Enter')attempt()});
-
-// ── CARD SHAKE
-const sty=document.createElement('style');
-sty.textContent='@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(4px)}}';
-document.head.appendChild(sty);
-</script>
+<main>
+  <h1>Anim Ward</h1>
+  <div class="rule"></div>
+  <p class="title">Subject Matter Expert</p>
+  <p class="org">Cybersecurity &amp; Information Systems Information Analysis Center</p>
+  <p class="links"><a href="https://www.linkedin.com/in/anim-ward">LinkedIn</a><a href="https://orcid.org/0009-0002-2323-5796">ORCID</a></p>
+</main>
+<footer>&copy; <span id="y">2026</span> Anim Ward</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
 </body>
 </html>
