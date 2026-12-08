@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Anim Ward</title>
-<meta name="description" content="Anim Ward — Subject Matter Expert, Cybersecurity & Information Systems Information Analysis Center.">
+<meta name="description" content="Anim Ward — Subject Matter Expert for CSIAC, a U.S. DoD Information Analysis Center sponsored by DTIC.">
 <meta property="og:title" content="Anim Ward">
-<meta property="og:description" content="Subject Matter Expert, Cybersecurity & Information Systems Information Analysis Center.">
+<meta property="og:description" content="Subject Matter Expert for CSIAC, a U.S. DoD Information Analysis Center sponsored by DTIC.">
 <meta property="og:url" content="https://animward.com/">
 <meta property="og:type" content="profile">
 <meta property="og:image" content="https://animward.com/images/og.jpg">
@@ -25,7 +25,7 @@
   "url": "https://animward.com/",
   "image": "https://animward.com/images/anim-ward.jpg",
   "jobTitle": "Subject Matter Expert",
-  "memberOf": {"@type": "Organization", "name": "Cybersecurity & Information Systems Information Analysis Center (CSIAC)", "url": "https://csiac.dtic.mil"},
+  "memberOf": {"@type": "Organization", "name": "Cybersecurity & Information Systems Information Analysis Center (CSIAC)", "url": "https://csiac.dtic.mil", "parentOrganization": {"@type": "GovernmentOrganization", "name": "Defense Technical Information Center (DTIC)", "url": "https://discover.dtic.mil"}},
   "sameAs": ["https://www.linkedin.com/in/anim-ward", "https://orcid.org/0009-0002-2323-5796"]
 }
 </script>
@@ -42,6 +42,8 @@ h1{font:400 clamp(48px,6.4vw,88px)/1.02 var(--serif);letter-spacing:-.02em}
 .rule{width:48px;height:2px;background:var(--accent);margin:32px 0 24px}
 .title{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
 .org{margin-top:8px;font-size:clamp(19px,1.7vw,23px);line-height:1.4;max-width:20em}
+.org-link{color:var(--fg);text-decoration-color:rgba(201,164,92,.5)}
+.detail{margin-top:14px;font-size:15px;line-height:1.55;color:var(--muted);max-width:30em}
 .links{margin-top:40px;display:flex;gap:28px}
 a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
 a:hover{color:var(--fg)}
@@ -67,7 +69,8 @@ footer{grid-column:1;grid-row:2;padding:28px 40px 28px 9vw;color:var(--muted);fo
   <h1>Anim Ward</h1>
   <div class="rule"></div>
   <p class="title">Subject Matter Expert</p>
-  <p class="org">Cybersecurity &amp; Information Systems Information Analysis Center</p>
+  <p class="org"><a class="org-link" href="https://csiac.dtic.mil">Cybersecurity &amp; Information Systems Information Analysis Center (CSIAC)</a></p>
+  <p class="detail">A U.S. DoD Information Analysis Center sponsored by DTIC within the Office of the Under Secretary of War for Research and Engineering. Operating under DoD contract FA8075&#8209;21&#8209;D&#8209;0001.</p>
   <p class="links"><a href="https://www.linkedin.com/in/anim-ward">LinkedIn</a><a href="https://orcid.org/0009-0002-2323-5796">ORCID</a></p>
 </main>
 <footer><span>&copy; <span id="y">2026</span> Anim Ward</span><span>Photo: Tarsipix Studios</span></footer>
