@@ -8,6 +8,7 @@ Personal site for Anim Ward. Two repos must stay identical: `animward-com` (anim
 - **Single highlight:** Subject Matter Expert for CSIAC (sponsor and contract line plus the personal-views disclaimer). Don't add other roles unless asked.
 - **Photos:** strip all metadata (EXIF, GPS, camera, software) before committing. Serve WebP with a JPEG fallback. Keep the photographer credit in the footer.
 - **No trackers or analytics** unless asked.
+- **No links to sister or network domains** (egex.ai, cia-us.com, anduril.wtf, freemasons.ai and the rest of the old network list), whether in pages, robots.txt, sitemaps, schema `sameAs` or manifests. The only external links are LinkedIn, ORCID and the official CSIAC, DTIC and DoD sites. animward.com and animward.online refer only to animward.com.
 - **No classification or control markings** (CUI, FOUO, ACCM, ORCON, USAP, etc.) or fake login gates.
 
 ## Keeping the two sites in sync
