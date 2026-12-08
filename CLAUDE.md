@@ -20,6 +20,6 @@ Personal site for Anim Ward. Two repos must stay identical: `animward-com` (anim
 
 ## Design
 - Palette comes from the stage photo: curtain indigo `#13112b` background, stage violet `#8b72ff` for links and focus, lavender-white `#ece9f7` text, dusk `#a49fc0` secondary text.
-- One typeface: Montserrat variable, self-hosted in `fonts/` (OFL). The name is set in weight 800, uppercase, with tight tracking. The role line is in 600 and body text in 400. (The owner asked for Alliance No. 2 or Proxima Nova; both are paid fonts, so Montserrat is the free stand-in. Swap it in if licensed files arrive.)
-- The name is the single bold element. No ALL-CAPS labels, no decorative rules, no two-tone headlines.
+- One typeface: Montserrat variable, self-hosted in `fonts/` (OFL). The name is set in weight 700, normal case, at a modest size (the owner finds a huge name "too ego"). The role line is in 600 and body text in 400. (The owner asked for Alliance No. 2 or Proxima Nova; both are paid fonts, so Montserrat is the free stand-in. Swap it in if licensed files arrive.)
+- The photo is the hero. Keep the name modest: no giant or all-caps name treatment. No ALL-CAPS labels, no decorative rules, no two-tone headlines.
 - Motion: one page-load moment only (the stage lights coming up on the photo, then the name rising), switched off for reduced motion.

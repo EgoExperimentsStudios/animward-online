@@ -54,12 +54,9 @@ body{font:400 17px/1.6 var(--font);min-height:100svh;-webkit-font-smoothing:anti
 
 main{grid-column:1;grid-row:1;align-self:center;padding:72px 32px 40px clamp(28px,8vw,128px);position:relative;z-index:1}
 
-/* The one bold element: the name, tall and condensed, reaching into the photo */
-h1{font-weight:800;text-transform:uppercase;line-height:.88;letter-spacing:-.035em;
-  font-size:clamp(72px,9.6vw,150px)}
-h1 span{display:block}
+h1{font-weight:700;line-height:1.1;letter-spacing:-.02em;font-size:clamp(34px,3.4vw,48px)}
 
-.role{margin-top:36px;max-width:26em;font-size:clamp(18px,1.4vw,21px);line-height:1.45;font-weight:600}
+.role{margin-top:20px;max-width:26em;font-size:clamp(18px,1.4vw,21px);line-height:1.45;font-weight:600}
 .role a{color:inherit}
 .detail{margin-top:14px;max-width:34em;font-size:15px;line-height:1.7;line-height:1.6;color:var(--dusk)}
 
@@ -87,9 +84,9 @@ footer p+p{margin-top:2px}
   .photo{min-height:0;height:64svh;max-height:600px}
   .photo img{object-position:50% 22%}
   .photo::after{background:linear-gradient(0deg,var(--curtain) 0%,rgba(19,17,43,.45) 24%,rgba(19,17,43,0) 52%)}
-  main{margin-top:-96px;padding:0 24px 40px}
-  h1{font-size:clamp(64px,21vw,120px)}
-  .role{margin-top:28px}
+  main{margin-top:-40px;padding:0 24px 40px}
+  h1{font-size:clamp(32px,9vw,40px)}
+  .role{margin-top:16px}
   footer{padding:8px 24px 32px}
 }
 </style>
@@ -102,7 +99,7 @@ footer p+p{margin-top:2px}
   </picture>
 </div>
 <main>
-  <h1><span>Anim</span><span>Ward</span></h1>
+  <h1>Anim Ward</h1>
   <p class="role">Subject Matter Expert for the <a href="https://csiac.dtic.mil">Cybersecurity &amp; Information Systems Information Analysis Center</a> (CSIAC).</p>
   <p class="detail">A U.S. DoD Information Analysis Center sponsored by DTIC within the Office of the Under Secretary of Defense for Research and Engineering. Operating under DoD contract FA8075&#8209;21&#8209;D&#8209;0001.</p>
   <p class="links">
