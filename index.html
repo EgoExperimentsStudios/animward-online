@@ -47,6 +47,7 @@ h1{font:400 clamp(48px,6.4vw,88px)/1.02 var(--serif);letter-spacing:-.02em}
 .links{margin-top:40px;display:flex;gap:28px}
 a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
 a:hover{color:var(--fg)}
+.disclaimer{flex-basis:100%;margin-top:4px}
 footer{grid-column:1;grid-row:2;padding:28px 40px 28px 9vw;color:var(--muted);font-size:13px;display:flex;flex-wrap:wrap;gap:4px 16px}
 @media (max-width:820px){
   body{display:block}
@@ -70,10 +71,10 @@ footer{grid-column:1;grid-row:2;padding:28px 40px 28px 9vw;color:var(--muted);fo
   <div class="rule"></div>
   <p class="title">Subject Matter Expert</p>
   <p class="org"><a class="org-link" href="https://csiac.dtic.mil">Cybersecurity &amp; Information Systems Information Analysis Center (CSIAC)</a></p>
-  <p class="detail">A U.S. DoD Information Analysis Center sponsored by DTIC within the Office of the Under Secretary of War for Research and Engineering. Operating under DoD contract FA8075&#8209;21&#8209;D&#8209;0001.</p>
+  <p class="detail">A U.S. DoD Information Analysis Center sponsored by DTIC within the Office of the Under Secretary of Defense for Research and Engineering. Operating under DoD contract FA8075&#8209;21&#8209;D&#8209;0001.</p>
   <p class="links"><a href="https://www.linkedin.com/in/anim-ward">LinkedIn</a><a href="https://orcid.org/0009-0002-2323-5796">ORCID</a></p>
 </main>
-<footer><span>&copy; <span id="y">2026</span> Anim Ward</span><span>Photo: Tarsipix Studios</span></footer>
+<footer><span>&copy; <span id="y">2026</span> Anim Ward</span><span>Photo: Tarsipix Studios</span><span class="disclaimer">Views expressed are my own and do not represent CSIAC, DTIC, or the Department of Defense.</span></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
 </body>
 </html>
