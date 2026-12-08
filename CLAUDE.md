@@ -23,3 +23,8 @@ Personal site for Anim Ward. Two repos must stay identical: `animward-com` (anim
 - One typeface: Montserrat variable, self-hosted in `fonts/` (OFL). The name is set in weight 700, normal case, at a modest size (the owner finds a huge name "too ego"). The role line is in 600 and body text in 400. (The owner asked for Alliance No. 2 or Proxima Nova; both are paid fonts, so Montserrat is the free stand-in. Swap it in if licensed files arrive.)
 - The photo is the hero. Keep the name modest: no giant or all-caps name treatment. No ALL-CAPS labels, no decorative rules, no two-tone headlines.
 - Motion: one page-load moment only (the stage lights coming up on the photo, then the name rising), switched off for reduced motion.
+
+## SEO
+- The title, meta description, Open Graph and Twitter tags all lead with the CSIAC / U.S. DoD affiliation. Keep them in sync with the visible page.
+- The JSON-LD `@graph` holds ProfilePage → Person (worksFor CSIAC) → CSIAC → DTIC → DoD. Only state facts that appear on the page or that the owner has confirmed.
+- animward.online has a canonical pointing to animward.com, so all ranking goes to .com.
