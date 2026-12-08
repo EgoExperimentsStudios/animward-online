@@ -17,3 +17,9 @@ Personal site for Anim Ward. Two repos must stay identical: `animward-com` (anim
 ## Workflow
 - Plain static HTML, no build step (`.nojekyll`).
 - Make changes on a branch and open a PR. Send desktop and phone screenshots, then merge only when the owner says so.
+
+## Design
+- Palette comes from the stage photo: curtain indigo `#13112b` background, stage violet `#8b72ff` for links and focus, lavender-white `#ece9f7` text, dusk `#a49fc0` secondary text.
+- One typeface: Archivo variable, self-hosted in `fonts/` (OFL). The name is set in 62% width, weight 800, uppercase. Body text is set at normal width.
+- The name is the single bold element. No ALL-CAPS labels, no decorative rules, no two-tone headlines.
+- Motion: one page-load moment only (the stage lights coming up on the photo, then the name rising), switched off for reduced motion.
